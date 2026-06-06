@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">MSARAT MADA Valet Parking</title>
+  <desc id="logoDesc">Clean brand logo for MSARAT MADA valet parking service in Riyadh.</desc>
+  <g transform="translate(207 20)">
+    <rect x="0" y="0" width="68" height="68" fill="#202020"/>
+    <rect x="78" y="0" width="68" height="68" fill="#f47724"/>
+    <rect x="0" y="78" width="68" height="68" fill="#f47724"/>
+    <rect x="78" y="78" width="68" height="68" fill="#202020"/>
+    <text x="34" y="48" fill="#ffffff" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="41" font-weight="700">M</text>
+    <text x="112" y="48" fill="#ffffff" text-anchor="middle" font-family="Arial, sans-serif" font-size="39" font-weight="500">81</text>
+    <text x="34" y="126" fill="#ffffff" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="41" font-weight="700">D</text>
+    <text x="112" y="126" fill="#ffffff" text-anchor="middle" font-family="Arial, sans-serif" font-size="39" font-weight="500">93</text>
+  </g>
+  <text x="280" y="195" fill="#4f4248" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" letter-spacing="0">MSARAT MADA</text>
+  <line x1="151" x2="409" y1="214" y2="214" stroke="#f47724" stroke-width="4" stroke-linecap="round"/>
+  <text x="280" y="252" fill="#4f4248" text-anchor="middle" font-family="Arial, sans-serif" font-size="33" font-weight="700" letter-spacing="0">Valet Parking</text>
+  <text x="280" y="284" fill="#6f6267" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="25" font-weight="700">خدمة صف السيارات</text>
+</svg>
