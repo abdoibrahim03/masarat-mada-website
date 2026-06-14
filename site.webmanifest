@@ -9,7 +9,7 @@
   "theme_color": "#171717",
   "icons": [
     {
-      "src": "assets/logo-mark.svg",
+      "src": "/assets/logo-mark.svg",
       "sizes": "any",
       "type": "image/svg+xml"
     }
