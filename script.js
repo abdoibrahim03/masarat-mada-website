@@ -136,12 +136,30 @@ document.querySelectorAll('a[href^="tel:"]').forEach((link) => {
   link.addEventListener("click", () => trackContactClick("phone_click", link));
 });
 
+document.querySelectorAll('a[href^="mailto:"]').forEach((link) => {
+  link.addEventListener("click", () => trackContactClick("email_click", link));
+});
+
+document.querySelectorAll("[data-field-track]").forEach((track) => {
+  const group = track.querySelector(".field-group");
+  if (!group) return;
+
+  const duplicateGroup = group.cloneNode(true);
+  duplicateGroup.setAttribute("aria-hidden", "true");
+  duplicateGroup.querySelectorAll("img").forEach((image) => image.setAttribute("alt", ""));
+  track.append(duplicateGroup);
+  track.classList.add("is-ready");
+});
+
 const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
 const revealSelectors = [
   ".section-heading",
   ".intro-visual",
   ".intro-content",
   ".intro-highlights > *",
+  ".field-heading > *",
+  ".field-marquee",
+  ".field-proof > *",
   ".why-card",
   ".service-card",
   ".service-links a",
