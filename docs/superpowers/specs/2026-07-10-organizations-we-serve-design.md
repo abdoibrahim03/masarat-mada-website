@@ -8,7 +8,7 @@ Add a polished social-proof section to the Arabic and English home pages that pr
 
 The work covers:
 
-- Converting the 19 supplied transparent PNG logos to optimized, lossless WebP assets.
+- Converting the 19 supplied PNG logos to optimized, lossless WebP assets.
 - Adding the same ordered logo wall to `index.html` and `en/index.html`.
 - Adding shared responsive styles to `styles.css`.
 - Verifying image integrity, ordering, responsive behavior, accessibility, and loading.
@@ -58,7 +58,7 @@ On hover-capable devices, cards move upward by 2px and change the border to `var
 
 ## Asset Preparation and Order
 
-Read the source files from `/Users/abdoibrahim03/Downloads/masarat_mada_arabic_deck_html/assets/logos`. Trim only fully transparent outer pixels to the alpha bounding box, without redrawing or changing any mark. Preserve transparency and original brand colors. After trimming, cap the longest edge at 800px while preserving aspect ratio, never enlarge a smaller source, and encode the result as lossless WebP.
+Read the source files from `/Users/abdoibrahim03/Downloads/masarat_mada_arabic_deck_html/assets/logos`. Trim only fully transparent outer pixels to the alpha bounding box when present, without redrawing or changing any mark. The supplied PNGs currently have fully opaque alpha channels, so do not synthesize transparency or remove their white backgrounds. Preserve the source alpha characteristics and original brand colors. After trimming, cap the longest edge at 800px while preserving aspect ratio, never enlarge a smaller source, and encode the result as lossless WebP.
 
 Store the converted files under `assets/partners/` with numeric prefixes that document and preserve the required priority:
 
@@ -96,7 +96,7 @@ There is no runtime data source or JavaScript failure mode. Before completion, c
 
 Verify the completed feature with the following checks:
 
-1. Confirm all 19 outputs are valid WebP files with transparency and no visible clipping.
+1. Confirm all 19 outputs are valid WebP files with the same alpha behavior as their sources and no visible clipping.
 2. Confirm both home pages reference the same 19 assets in the exact documented order.
 3. Load the Arabic and English home pages and confirm there are no missing-asset requests or console errors.
 4. Inspect representative desktop, tablet, and mobile widths. Confirm the 5/3/2-column behavior and centered incomplete final row.
@@ -107,4 +107,4 @@ Verify the completed feature with the following checks:
 
 ## Acceptance Criteria
 
-The feature is complete when both home pages contain the localized section in the agreed placement, all 19 organizations appear in the required priority order, the converted WebP logos retain their appearance and transparency, the responsive layout remains polished from mobile to desktop, and verification finds no missing files, cropping, distortion, or accessibility regressions.
+The feature is complete when both home pages contain the localized section in the agreed placement, all 19 organizations appear in the required priority order, the converted WebP logos retain their appearance and source alpha characteristics, the responsive layout remains polished from mobile to desktop, and verification finds no missing files, cropping, distortion, or accessibility regressions.
